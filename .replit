@@ -1,0 +1,2 @@
+run = "bash -lc 'npm install && npm start'"
+language = "nodejs"
